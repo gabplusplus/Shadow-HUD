@@ -1,0 +1,17 @@
+# Firmware: the original images belong to Epomaker, and the patched one contains them. See README.md for how to get them.
+/firmware/vendor/
+/firmware/out/
+*.bin
+*.zip
+
+# Built programs
+*.app/
+/firmware/screenfw
+/firmware/livetest/livetest
+
+# Machine and personal files
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+*.log
