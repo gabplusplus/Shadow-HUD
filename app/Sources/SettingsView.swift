@@ -46,7 +46,7 @@ struct SettingsView: View {
             VStack(spacing: 10) {
                 HStack(spacing: 6) {
                     GlassEffectContainer(spacing: 2) { HStack(spacing: 6) { tab(.faces, "Faces", "person.crop.rectangle.stack"); tab(.activities, "Activities", "bolt.fill"); tab(.settings, "Settings", "gearshape") } }
-                    Choice("Quit Keyboard HUD", false, .circle, { NSApp.terminate(nil) }) { Image(systemName: "power").font(.system(size: 12, weight: .semibold)).frame(width: 28, height: 28) }.keyboardShortcut("q")
+                    Choice("Quit Shadow HUD", false, .circle, { NSApp.terminate(nil) }) { Image(systemName: "power").font(.system(size: 12, weight: .semibold)).frame(width: 28, height: 28) }.keyboardShortcut("q")
                 }
                 ScrollView { Group { switch hud.tab { case .faces: FacesView(hud); case .activities: ActivitiesView(hud); case .settings: GeneralView(hud) } }.padding(.horizontal, 6).padding(.vertical, 2) }.scrollBounceBehavior(.basedOnSize).padding(.horizontal, -6)
             }.frame(width: 312, height: 452)

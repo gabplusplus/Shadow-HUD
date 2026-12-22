@@ -1,9 +1,9 @@
-# Keyboard HUD
+# The Shadow HUD app
 
-The Mac app of [Shadow HUD](../README.md): a menu bar app for the Epomaker Shadow-X's screen. It shows what is playing, your next event, the weather with the time and date, rain
+The Mac part of [Shadow HUD](../README.md): a menu bar app for the Epomaker Shadow-X's screen. It shows what is playing, your next event, the weather with the time and date, rain
 warnings and a focus timer. It needs the live-draw screen firmware 0.48 (see `../firmware/README.md`) and never writes to flash.
 
-    ./build.sh        builds "Keyboard HUD.app"
+    ./build.sh        builds "Shadow HUD.app"
     ./run_tests.sh    tests the app's code against the emulated keyboard (needs the firmware files, see ../README.md)
     ./test/ui.sh      tests the settings panel, which opens on the screen by itself for about 20 seconds
 

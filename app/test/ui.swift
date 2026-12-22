@@ -26,7 +26,7 @@ enum UITest {
         let hud = Delegate.hud!; hud.songOn = false /* the Mac may be playing one */; hud.city = City(name: "Paris", region: "France", latitude: 48.85, longitude: 2.35)
         var beat = Date(), worst = 0.0, calm = 0.0, when = 0.0; let begun = Date()                     // how long the panel ever stands still
         let pulse = Timer(timeInterval: 0.02, repeats: true) { _ in let d = Date().timeIntervalSince(beat); if d > worst { worst = d; when = Date().timeIntervalSince(begun) }; beat = Date() }; RunLoop.main.add(pulse, forMode: .common)
-        func panel() -> NSWindow? { NSApp.windows.first { $0.title == "Keyboard HUD" && $0.isVisible && $0.styleMask.contains(.titled) } }
+        func panel() -> NSWindow? { NSApp.windows.first { $0.title == "Shadow HUD" && $0.isVisible && $0.styleMask.contains(.titled) } }
         FaceFiles.folder = URL(fileURLWithPath: folder).appendingPathComponent("Faces-\(getpid())"); var first: CGImage?
         /// An evening sky, or with more frames a ball that bounces in it.
         func file(_ name: String, _ type: String, _ n: Int) -> URL {
@@ -74,7 +74,7 @@ enum UITest {
         after(2.5) { ok("the weather follows the new city", hud.sky?.city == "London"); hud.enabled = false }
         after(0.6) { ok("switched off, nothing is drawn", hud.preview.live == nil && hud.line == "Off"); shot("off"); hud.tab = .faces }
         after(0.1) { hud.enabled = true; d.showWindow() }
-        after(1) { let w = NSApp.windows.first { $0.title == "Keyboard HUD" && $0.isVisible && $0.styleMask.contains(.titled) }; ok("opening the app again shows a window", w != nil); save(w, "window") }
+        after(1) { let w = NSApp.windows.first { $0.title == "Shadow HUD" && $0.isVisible && $0.styleMask.contains(.titled) }; ok("opening the app again shows a window", w != nil); save(w, "window") }
         after(0.3) { ok("the panel never stands still for long (\(Int(worst * 1000)) ms at \(String(format: "%.1f", when)) s)", worst < 0.4) }
         after(0.1) { UserDefaults.standard.removePersistentDomain(forName: Bundle.main.bundleIdentifier!); print(bad == 0 ? "all ok" : "\(bad) failed"); NSApp.terminate(nil) }
         next()

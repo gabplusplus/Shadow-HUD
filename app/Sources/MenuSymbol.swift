@@ -8,7 +8,7 @@ enum MenuSymbol: Int, CaseIterable {
 
     func image(on: Bool) -> NSImage {
         let i = NSImage(size: NSSize(width: width, height: 18), flipped: true) { _ in self.draw(NSGraphicsContext.current!.cgContext, on); return true }
-        i.isTemplate = true; i.accessibilityDescription = "Keyboard HUD"; return i
+        i.isTemplate = true; i.accessibilityDescription = "Shadow HUD"; return i
     }
     private func draw(_ c: CGContext, _ on: Bool) {
         func path(_ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat, _ r: CGFloat) -> CGPath { let r = min(r, w / 2, h / 2); return CGPath(roundedRect: CGRect(x: x, y: y, width: w, height: h), cornerWidth: r, cornerHeight: r, transform: nil) }

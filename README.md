@@ -7,7 +7,7 @@ display for your Mac: the song that is playing, the weather, your next event, a 
 
 It has two parts:
 
-- **A Mac app** ("Keyboard HUD") that lives in the menu bar, decides what to show and sends it to the keyboard over USB.
+- **A Mac app** that lives in the menu bar, decides what to show and sends it to the keyboard over USB.
 - **A small patch for the keyboard's screen firmware**, so the Mac can draw straight to the screen. The original firmware can only
   store pictures in flash memory, which is slow and wears the memory out. The patch draws from RAM and writes nothing to flash.
 
@@ -80,7 +80,7 @@ Close the Epomaker software and its web configurator first. The screen then repo
 ```bash
 cd ../app
 ./build.sh
-open "Keyboard HUD.app"
+open "Shadow HUD.app"
 ```
 
 Click its symbol in the menu bar, and choose a city if you want the weather.

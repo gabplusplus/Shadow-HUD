@@ -1,4 +1,4 @@
-// Keyboard HUD: shows what is playing, the next event, the weather and a focus timer on the Epomaker Shadow-X's screen.
+// Shadow HUD: shows what is playing, the next event, the weather and a focus timer on the Epomaker Shadow-X's screen.
 import SwiftUI
 
 final class Delegate: NSObject, NSApplicationDelegate {
@@ -15,7 +15,7 @@ final class Delegate: NSObject, NSApplicationDelegate {
     func showWindow() {
         if window == nil, let h = Self.hud {
             let w = NSWindow(contentViewController: NSHostingController(rootView: SettingsView(h)))
-            w.title = "Keyboard HUD"; w.styleMask = [.titled, .closable, .miniaturizable]; w.isReleasedWhenClosed = false; w.center(); window = w
+            w.title = "Shadow HUD"; w.styleMask = [.titled, .closable, .miniaturizable]; w.isReleasedWhenClosed = false; w.center(); window = w
         }
         NSApp.activate(ignoringOtherApps: true); window?.makeKeyAndOrderFront(nil)
     }

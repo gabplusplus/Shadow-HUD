@@ -1,4 +1,4 @@
-// Prints a line of JSON whenever what is playing on this Mac changes, with the cover art. Keyboard HUD runs it inside
+// Prints a line of JSON whenever what is playing on this Mac changes, with the cover art. Shadow HUD runs it inside
 // /usr/bin/perl (see nowplaying.pl), because macOS answers this question only for its own programs.
 #import <AppKit/AppKit.h>
 #import <objc/message.h>
