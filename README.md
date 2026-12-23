@@ -5,6 +5,16 @@ A custom display for the **Epomaker Shadow-X** keyboard.
 The Shadow-X has a small 96 x 160 color screen that normally shows a clock and a few stored pictures. Shadow HUD turns it into a live
 display for your Mac: the song that is playing, the weather, your next event, a focus timer, or your own photos and GIFs.
 
+<p align="center">
+  <img src="docs/images/now-playing.png" width="15%" alt="Now playing">
+  <img src="docs/images/weather.png" width="15%" alt="Weather">
+  <img src="docs/images/next-event.png" width="15%" alt="Next event">
+  <img src="docs/images/focus-timer.png" width="15%" alt="Focus timer">
+  <img src="docs/images/rain-warning.png" width="15%" alt="Rain warning">
+  <img src="docs/images/photo.png" width="15%" alt="A photo with the time and date">
+</p>
+<p align="center"><sub>Now playing, weather, next event, focus timer, rain warning, and a photo. Drawn by the app, with made-up sample data.</sub></p>
+
 It has two parts:
 
 - **A Mac app** that lives in the menu bar, decides what to show and sends it to the keyboard over USB.
@@ -28,6 +38,10 @@ It has two parts:
 | Clock, photos and GIFs | the same, alone or taking turns, with the time, date or temperature on top if you like |
 
 Everything is set in a panel in the menu bar, with a live preview of the keyboard's screen. [app/README.md](app/README.md) has the details.
+
+<p align="center">
+  <img src="docs/images/settings.png" width="526" alt="The settings panel, with a preview of the keyboard's screen and the faces to choose from">
+</p>
 
 ## What you need
 
