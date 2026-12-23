@@ -13,7 +13,7 @@ display for your Mac: the song that is playing, the weather, your next event, a 
   <img src="docs/images/rain-warning.png" width="15%" alt="Rain warning">
   <img src="docs/images/photo.png" width="15%" alt="A photo with the time and date">
 </p>
-<p align="center"><sub>Now playing, weather, next event, focus timer, rain warning, and a photo. Drawn by the app, with made-up sample data.</sub></p>
+<p align="center"><sub>Now playing, weather, next event, focus timer, rain warning, and a photo.</sub></p>
 
 It has two parts:
 
